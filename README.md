@@ -3,6 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Vectorized-150458?logo=pandas&logoColor=white)
 ![Tests](https://img.shields.io/badge/Tests-Pytest-0A9EDC?logo=pytest&logoColor=white)
+![CI](https://github.com/adiuok/ma-crossover-backtester/actions/workflows/ci.yml/badge.svg)
 
 A modular, vectorized quantitative backtesting engine in Python that evaluates a **20-day / 50-day Moving Average Crossover** strategy against a passive **Buy-and-Hold** benchmark, complete with strict look-ahead bias prevention, transaction cost modeling, institutional risk metrics, and publication-ready tear sheets.
 
