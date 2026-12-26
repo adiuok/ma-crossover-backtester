@@ -1,0 +1,1 @@
+"""Moving Average Crossover Backtester package."""
